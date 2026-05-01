@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONGÉ DEPOT SME AGADIR</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body>
+    <div id="root"></div>
+    <script>
+        window.APP_DATA = {
+            workers: [{"id":"1777655085514","name":"BEN LAMINE MOHAMED","startDate":"2002-05-01"},{"id":"1777656939363","name":"LAARBI AHARMOUD ","startDate":"2009-05-01"},{"id":"1777657470566","name":"YASSINI ","startDate":"2002-05-23"}],
+            holidays: [],
+            leaves: [{"id":"1777656055857","workerId":"1777655085514","startDate":"2026-05-01","endDate":"2026-05-29","signatureDate":"2026-05-01","daysTaken":25},{"id":"1777656965768","workerId":"1777656939363","startDate":"2026-05-08","endDate":"2026-05-31","signatureDate":"2026-05-01","daysTaken":16,"holidaysAndSundays":8,"totalDays":24},{"id":"1777658102333","workerId":"1777657470566","startDate":"2026-04-18","endDate":"2026-05-18","signatureDate":"2026-05-01","daysTaken":25,"holidaysAndSundays":6,"totalDays":31}],
+            settings: {"daysPerMonth":1.5,"bonusDays":0.5,"bonusIntervalYears":2,"maxBonusDays":6,"minMonthsEligibility":6}
+        };
+    </script>
+    <script type="text/babel" src="script.js"></script>
+</body>
+</html>

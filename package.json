@@ -1,0 +1,10 @@
+{
+  "name": "conge-depot-sme-agadir",
+  "version": "1.0.0",
+  "description": "CONGÉ DEPOT SME AGADIR",
+  "main": "script.js",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "dependencies": {}
+}

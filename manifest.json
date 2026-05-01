@@ -1,0 +1,8 @@
+{
+  "name": "CONGÉ DEPOT SME AGADIR",
+  "short_name": "CONGÉ",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#1E3A8A"
+}
